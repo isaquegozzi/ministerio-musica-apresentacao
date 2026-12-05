@@ -7,7 +7,7 @@
 Escalas, cifras e repertório em um só lugar.<br>
 Uma plataforma para organizar a equipe e preparar cada encontro.
 
-**Em produção, com cerca de 30 usuários.**
+**Em produção, utilizado por cerca de 80 pessoas.**
 
 **[Falar com o desenvolvedor](https://github.com/isaquegozzi)**
 
@@ -41,6 +41,12 @@ A proposta é simples: facilitar os combinados durante a semana para que a equip
 2. **Combinar:** acompanhar a disponibilidade e as confirmações da equipe.
 3. **Preparar:** consultar as músicas, revisar as cifras e conferir os tons.
 4. **Participar:** abrir as referências do encontro no celular, tablet ou computador.
+
+## Stack
+
+- **Front-end e aplicação:** Next.js, React e TypeScript
+- **Banco de dados e autenticação:** Supabase (PostgreSQL e controle de acesso por perfil)
+- **Deploy:** Vercel
 
 ## Sobre este repositório
 
